@@ -20,4 +20,6 @@ Anthropic's first-ever Claude Student Ambassador in India, a Y Combinator Startu
 
 ![Skills](https://skillicons.dev/icons?i=python,typescript,cpp,java,react,nodejs,mongodb,docker,redis,git)
 
+<img src="https://github-stats-extended.vercel.app/api?username=vaibhav11123&show_icons=true&hide_title=true&hide_border=true" alt="GitHub stats" />
+
 📫 [LinkedIn](https://linkedin.com/in/vaibhav-singh-vs23)
