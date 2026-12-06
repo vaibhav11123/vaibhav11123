@@ -1,7 +1,7 @@
 <table>
 <tr>
 <td width="340">
-<img src="https://raw.githubusercontent.com/vaibhav11123/vaibhav11123/refs/heads/profile-dir-chatgpt/1-chatgpt_portrait.png" alt="vaibhav, pixel-art portrait" width="320">
+<img src="https://raw.githubusercontent.com/vaibhav11123/vaibhav11123/refs/heads/main/1-chatgpt_portrait.png" alt="vaibhav, pixel-art portrait" width="320">
 </td>
 <td>
 
