@@ -1,9 +1,24 @@
-### Vaibhav Singh
-
-Building AI systems at IIT Delhi. Anthropic's first Claude Student Ambassador in India — founded the Claude Builder Club, now 2,500+ members. Y Combinator Startup School 2026 (top 5% of 30,000+ applicants).
-
-Currently building [Hublet](https://github.com/vaibhav11123/hublet), a real-estate lead-matching platform — [live](https://frontend-beta-sooty-87.vercel.app). Previously AI & Automation intern at EY GDS (RAG pipelines over legacy COBOL systems), and an open-source contributor to [SymPy](https://github.com/sympy/sympy).
-
-[LinkedIn](https://linkedin.com/in/vaibhav-singh-vs23)
-
-[Blog](https://vaibhav11123.github.io/a-machine-does-not-contain-its-future/)
+```text
+****+#****+=:....:------:::::::::------=++**   vaibhav@github
+***++****-.......:::::::::::::::::::--=--==+   ------------------
+##*+++++-..........:::::::::::::::::-------=   os:        iit delhi '27, b.tech
+*=++++-...... ....:::::::..::::::::::::::---   role:      systems engineer
+#***#=........  ..................:::::::---   shell:     python / rust / jax
+##**#+-:.........  .................:....::-   
+%%##%##*-.:.......   ........ ............::   building:  AgentCOGS + MCP Watchdog
+@@%@@@@@+::.......::::----:::::::::::......:   uptime:    100+ developers run my code
+@@#%+-==-::::.....:-----:::::::--===-.......   bench:     0 discrepancy / 180,000 reqs
+@%*#+-%#*-:..::...::----::..:::::-===:......   kernel:    1.21x TPU v5e projection speedup
+%#%@**@@+-::::::. ..:---::.::------=+=:.....   research:  0.918 mean MRR (rivrank)
+%%%@#+%#=-::::::..::.:-::..:=-::::-=++-:....   tests:     731, fails closed (wardyn)
+%%@@@***=-----:.:+*+:---:::------::=*+=:.::-   backed:    Rs 2.5L govt + iit delhi (hublet)
+#*%%##+=----:::-**++::===-----==-:=+++--=+++   standard:  ISO 1219 verified (sequence-circuit)
++++****=------+++***=--======++=-=++*=-==+=-   oss:       academic-studio: cli + mcp + scrapers
++++++++-----:--=+==++==---=======++*++==-==+   
+===-::----:-:::-----===+=========++++==--=*#   badge:     first claude student ambassador in asia
+.     .--::.:--::----===========+++==++***%%   club:      claude builder club iit delhi, 3,000+
+       :-:::::---=--==----======++- .:-***#%   work:      ey gds, ai & automation intern
+       .:::-::::::::-::::-=====++-      .:::   links:     vaibhav11123.github.io
+        .:::--------====--======:              
+         :::::::--=====---=====:               
+```
