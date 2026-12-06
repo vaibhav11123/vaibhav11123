@@ -1,9 +1,33 @@
-### Vaibhav Singh
+<table>
+<tr>
+<td width="340">
+<img src="https://raw.githubusercontent.com/vaibhav11123/vaibhav11123/refs/heads/profile-dir-chatgpt/1-chatgpt_portrait.png" alt="vaibhav, pixel-art portrait" width="320">
+</td>
+<td>
 
-Building AI systems at IIT Delhi. Anthropic's first Claude Student Ambassador in India — founded the Claude Builder Club, now 2,500+ members. Y Combinator Startup School 2026 (top 5% of 30,000+ applicants).
+```text
+vaibhav@github
+------------------
+os:        iit delhi '27, b.tech
+role:      systems engineer
+shell:     python / rust / jax
+building:  AgentCOGS + MCP Watchdog
+uptime:    100+ developers run my code
+bench:     0 discrepancy / 180,000 reqs
+kernel:    1.21x TPU v5e speedup
+research:  0.918 mean MRR (rivrank)
+tests:     731, fails closed (wardyn)
+backed:    Rs 2.5L govt+iitd (hublet)
+standard:  ISO 1219 (sequence-circuit)
+oss:       academic-studio cli+mcp
+badge:     1st claude ambassador in asia
+club:      builder club iit delhi, 3,000+
+work:      ey gds, ai & automation
+links:     vaibhav11123.github.io
+```
 
-Currently building [Hublet](https://github.com/vaibhav11123/hublet), a real-estate lead-matching platform — [live](https://frontend-beta-sooty-87.vercel.app). Previously AI & Automation intern at EY GDS (RAG pipelines over legacy COBOL systems), and an open-source contributor to [SymPy](https://github.com/sympy/sympy).
+</td>
+</tr>
+</table>
 
-[LinkedIn](https://linkedin.com/in/vaibhav-singh-vs23)
-
-[Blog](https://vaibhav11123.github.io/a-machine-does-not-contain-its-future/)
+<sub>iit delhi '27 · systems engineer · <a href="https://vaibhav11123.github.io">vaibhav11123.github.io</a></sub>
